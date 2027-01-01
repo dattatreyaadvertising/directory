@@ -20,7 +20,7 @@ window.ADVERTISEMENTS = [
     phone: "+91 0000000",
     website: "www.yourbusiness.com",
     address: "Main Road, Your Town, West Bengal, India",
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwS2TlUaQdEa0uB-vKXN1cXdIZYcqf-rSyVGknNQrJ8PrCM5l5Gp0S3xA&s=10",
+    image: "images/Advertising2.gif",
     imageCaption: "GOOD SERVICE. GREAT VALUE."
   },
  
@@ -34,7 +34,7 @@ window.ADVERTISEMENTS = [
     phone: "+91 7029438570",
     website: "",
     address: "anandaganja,Chakdaha,Nadia, West Bengal, India",
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwS2TlUaQdEa0uB-vKXN1cXdIZYcqf-rSyVGknNQrJ8PrCM5l5Gp0S3xA&s=10s",
+    image: "images/Advertising.gif",
     imageCaption: "sprade your advertisment"
   },
    {
